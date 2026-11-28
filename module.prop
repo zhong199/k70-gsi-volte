@@ -1,0 +1,6 @@
+id=volte_fix_rothko
+name=K70至尊版GSI通话修复
+version=v1.0
+versionCode=1
+author=k70至尊版gsi通话修复
+description=修复 Redmi K70 至尊版 (rothko) 刷 GSI 后无法打电话的问题。开机自动设置 persist.dbg.volte_avail_ovr 与 persist.dbg.vt_avail_ovr，绕过 MTK IMS 在 Android 16 GSI + Android 14 vendor 上的 subId=-1 断层。不修改任何分区，卸载即还原。
