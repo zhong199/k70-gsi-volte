@@ -2,6 +2,8 @@
 
 [中文](#中文) | [English](#english)
 
+> ✅ 已在 Redmi K70 至尊版 (rothko) + Android 16 GSI + 中国联通上验证通话正常
+
 ---
 
 ## 中文
@@ -104,6 +106,8 @@ adb shell su -c 'cat /data/local/tmp/volte_fix.log'     # 开机脚本日志
 ---
 
 ## English
+
+> ✅ Verified working on Redmi K70 Ultra (rothko) + Android 16 GSI + China Unicom
 
 Fixes "mobile data works but calls fail" on **Redmi K70 Ultra (rothko)** after flashing a GSI.
 
